@@ -5,6 +5,9 @@
   "description": "Custom colour themes with paired light and dark palettes, selectable from General settings",
   "type": "module",
   "main": "lib/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
