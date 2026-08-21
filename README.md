@@ -10,7 +10,6 @@ This is the author source. The Plugin Hub hosts download artifacts; do not treat
 | `browser` | `dsh-plugin-browser` | Chrome tab the user and agent share |
 | `catalog` | `dsh-plugin-catalog` | Hub + GitHub-topic plugin browser |
 | `chat-density` | `dsh-plugin-chat-density` | Compact chat layout |
-| `p5` | `dsh-plugin-p5` | Persona 5 skin |
 | `resend` | `dsh-plugin-resend` | Resend / regenerate from a session fork |
 | `skillcard` | `dsh-plugin-skillcard` | Wear Character, class, and skill seats |
 | `skillpress` | `dsh-plugin-skillpress` | Author and stamp cards |

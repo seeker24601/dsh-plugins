@@ -85,7 +85,6 @@ ${on} [class*="centerCol"]::before,
 ${on} [class*="centerCol"]::after,
 ${on}[data-ds-dark-theme] [class*="centerCol"],
 ${on}[data-dsh-theme] [class*="centerCol"],
-${on}[data-dsh-p5] [class*="centerCol"],
 ${on} .wSkVaW_root,
 ${on} .wSkVaW_root[data-phase],
 ${on} .wSkVaW_scrollBody,
@@ -104,8 +103,7 @@ ${on} [data-composer-seat]{
 ${on} [class*="centerCol"]::before,
 ${on} [class*="centerCol"]::after,
 ${on}[data-ds-dark-theme] [class*="centerCol"]::before,
-${on}[data-dsh-theme] [class*="centerCol"]::before,
-${on}[data-dsh-p5] [class*="centerCol"]::before{
+${on}[data-dsh-theme] [class*="centerCol"]::before{
   content:none!important;display:none!important;background:none!important
 }
 ${on} [class*="sidebarCol"]{

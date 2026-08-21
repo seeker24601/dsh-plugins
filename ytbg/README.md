@@ -22,7 +22,7 @@ halo so it stays readable over the picture.
 - Chrome is made translucent so the picture reads through. Chat copy gets a
   dark text halo (Twitch-style). That helps over video; it can look a bit
   heavy on already-solid bubbles, and a bright clip can still win.
-- Arasaka / Militech / Phantom / P5 column washes are switched off while the
+- Arasaka / Militech / Phantom column washes are switched off while the
   backdrop is on — otherwise they paint over the video.
 - Sidebar frost is a flat translucent fill, not `backdrop-filter`. Blur on the
   sidebar column turned it into a containing block and crushed Settings.
