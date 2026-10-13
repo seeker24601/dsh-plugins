@@ -1,4 +1,0 @@
-# One row: the client override is the whole plugin.
-- insert:
-    - id: plugin-resend
-      name: dsh-plugin-resend
