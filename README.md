@@ -2,7 +2,7 @@
 
 DeepSeek Harness plugins. One folder per plugin. Package names stay `dsh-plugin-<slug>`.
 
-This is the author source. The Plugin Hub hosts download artifacts; do not treat GitHub topics as the catalog.
+This is the author source. The Plugin Hub hosts download artifacts; do not treat GitHub topics as the catalog. Browse the overview on [Seeker Studio](https://seeker-studio.games/plugins).
 
 | Folder | Package | What |
 |---|---|---|
